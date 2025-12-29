@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2025
+ * Copyright (c) 2025 Tim Buchalka
  *
  * Shared RND implementation for BASIC Computer Games C ports.
  * Uses the exact Microsoft BASIC RND algorithm from Altair 8K BASIC 4.0

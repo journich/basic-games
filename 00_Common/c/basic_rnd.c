@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2025
+ * Copyright (c) 2025 Tim Buchalka
  *
  * Exact Microsoft BASIC RND algorithm from Altair 8K BASIC 4.0.
  * Traced from 8kbas_src.mac lines 4401-4499.

@@ -1,13 +1,12 @@
 /*
- * Bullfight - C Port
- * From "BASIC Computer Games" by David Ahl
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * C port using the Altair-C-Basic compatibility layer for
- * 100% output compatibility with the original BASIC version.
- *
- * A bullfighting simulation where you must survive passes with
- * the bull and try to kill it for glory.
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

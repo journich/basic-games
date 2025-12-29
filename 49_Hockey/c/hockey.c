@@ -1,23 +1,12 @@
 /*
- * Hockey - C Port
- * From "BASIC Computer Games" by David Ahl (1978)
- * Original by Robert Puopolo, 1973
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * A two-player hockey simulation game where each team controls 6 players
- * (left wing, center, right wing, left defense, right defense, goalkeeper).
- * Players choose pass combinations and shot types to score goals.
- *
- * Game Flow:
- * 1. Enter team names and player rosters
- * 2. For each minute of play:
- *    - Random face-off determines puck control
- *    - Player chooses number of passes (0-3)
- *    - Game generates passing plays based on count
- *    - Player chooses shot type (slapshot, wristshot, backhand, snap shot)
- *    - Player aims at goal area (4 corners)
- *    - Random outcome determines save or goal
- * 3. Final score and statistics displayed
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

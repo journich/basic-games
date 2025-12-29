@@ -1,9 +1,12 @@
 /*
- * Slots - C port of the BASIC game from "BASIC Computer Games"
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * Original BASIC version by Fred Mirabelle and Bob Harper, Jan 29, 1973
- * Converted to C using the basic_compat library for 100% output compatibility.
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

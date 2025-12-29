@@ -1,27 +1,12 @@
 /*
- * Horserace - C Port
- * From "BASIC Computer Games" by David Ahl (1978)
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * A horse racing betting simulation for up to 10 players.
- * Each race features 8 horses with randomized odds based on their
- * randomly-generated "speed ratings". Players place bets on horses,
- * then watch an ASCII race where horses move down the screen.
- *
- * Game Flow:
- * 1. Enter number of bettors and their names
- * 2. Display horses with their odds (randomized each race)
- * 3. Each player bets on a horse (number) with an amount (< $100,000)
- * 4. Race animates with horses shown by number, moving down screen
- * 5. First horse to position 28 wins
- * 6. Winning bettors receive payout based on odds
- * 7. Option to play again
- *
- * Race Mechanics:
- * - Each horse has a "speed rating" D(i) from 1-10 (random)
- * - Odds are calculated as total_ratings / horse_rating
- * - Movement per turn is 1-7 spaces based on random roll vs odds threshold
- * - Better horses (higher D value) have lower odds and move faster on average
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

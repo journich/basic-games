@@ -1,21 +1,12 @@
 /*
- * Acey Ducey - C17 Port
- * Original BASIC by Bill Palmby of Prairie View, Illinois
- * From "BASIC Computer Games" by David Ahl (1978)
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * This is a faithful port that produces identical output to the original
- * BASIC program, including all bugs and quirks:
- *
- * - Variable N=100 is assigned but never used (line 100)
- * - Extra blank line printed only when card B is an Ace (line 640)
- * - "ACE" for card C has a leading space (line 890)
- * - Extra blank line printed only when card C is an Ace (line 900)
- * - Redundant range checks on card values
- *
- * The game: Two cards are dealt. Bet on whether a third card's value
- * will fall between the first two. Cards are 2-14 (Jack=11, Queen=12,
- * King=13, Ace=14).
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

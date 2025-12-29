@@ -1,6 +1,6 @@
 /*
  * SPDX-License-Identifier: MIT
- * Copyright (c) 2025
+ * Copyright (c) 2025 Tim Buchalka
  *
  * BASIC Compatibility Layer for C Ports
  *

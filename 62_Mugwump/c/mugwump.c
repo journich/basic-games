@@ -1,10 +1,12 @@
 /*
- * Mugwump - C Port
- * Courtesy People's Computer Company
- * From "BASIC Computer Games" by David Ahl (1978)
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * Find four hidden Mugwumps on a 10x10 grid.
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

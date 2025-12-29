@@ -1,11 +1,12 @@
 /*
- * Flip Flop - C Port
- * From "BASIC Computer Games" by David Ahl (1978)
- * Original by Michael Cass
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * A puzzle game where you change X's to O's by typing positions 1-10.
- * Each position affects one or two cells in a deterministic pattern.
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

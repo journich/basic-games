@@ -1,9 +1,12 @@
 /*
- * Qubic (3D Tic-Tac-Toe) - C port from BASIC
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * Original BASIC source from "BASIC Computer Games" (1978)
- * Ported to C using basic_compat.h for 100% output compatibility
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <string.h>
 #include "basic_compat.h"

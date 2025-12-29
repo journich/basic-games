@@ -1,11 +1,12 @@
 /*
- * Boxing - C17 Port
- * From "BASIC Computer Games" by David Ahl (1978)
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * An Olympic-style boxing simulation (3 rounds, 2 out of 3 wins).
- * You specify your boxer's best punch and vulnerability, then
- * take turns throwing punches against the computer opponent.
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>

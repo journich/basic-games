@@ -1,11 +1,12 @@
 /*
- * Bombardment - C17 Port
- * From "BASIC Computer Games" by David Ahl (1978)
+ * SPDX-License-Identifier: MIT
+ * Copyright (c) 2025 Tim Buchalka
  *
- * A strategic game where you place 4 platoons at outposts (1-25) and try
- * to destroy the computer's 4 platoons by firing missiles at outposts.
- * The computer does the same to you.
+ * C port of a game from "BASIC Computer Games" edited by David H. Ahl (1978).
+ * The original BASIC programs are Copyright (c) 1978 David H. Ahl.
+ * https://en.wikipedia.org/wiki/BASIC_Computer_Games
  */
+
 
 #include <stdio.h>
 #include <stdlib.h>
